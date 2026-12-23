@@ -6,7 +6,7 @@ Expense Tracker is used to track daily income and expenses , categorize them and
 2. Sayali Dattatray Yadav
 3. Saniya Pandurang Kudale
 
-# Tool Used
+# Tools Used
 1. GitHub
 2. Agile Board
 3. Markdown
