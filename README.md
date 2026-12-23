@@ -12,5 +12,5 @@ Expense Tracker is used to track daily income and expenses , categorize them and
 3. Markdown
 
 # Branching Stratergy
-1. main: stable code
-2. feature branches: individual feature
+1. main : stable code
+2. feature branches : individual feature
